@@ -1,0 +1,5 @@
+# Telegram Bot Token
+BOT_TOKEN=your_bot_token_here
+
+# Dadata API Key
+METRO_API_KEY=your_dadata_api_key_here
